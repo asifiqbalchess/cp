@@ -1,0 +1,10 @@
+﻿:root {
+  --square-light: #f0d9b5;
+  --square-dark: #b58863;
+  --panel-bg: #0b0d0f;
+  --accent: #7fb13b;
+}
+
+.react-chessboard__board { border-radius: 8px; box-shadow: 0 8px 20px rgba(0,0,0,0.6); }
+.square.light { background-color: var(--square-light) !important; }
+.square.dark { background-color: var(--square-dark) !important; }

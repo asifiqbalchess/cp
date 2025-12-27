@@ -1,0 +1,3 @@
+﻿@echo off
+echo Starting Server.js...
+node server.js

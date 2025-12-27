@@ -1,0 +1,3 @@
+﻿@echo off
+echo Starting MongoDB...
+start "" ".\mongodb\bin\mongod.exe" --dbpath ".\mongodb\data"
